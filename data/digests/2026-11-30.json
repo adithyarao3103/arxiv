@@ -1,0 +1,223 @@
+{
+ "lead": {
+  "headline": "Reflection Matrices by Contraction and Reduction",
+  "body": [
+   "We reconsider the construction of reflection matrices for the factorised AdS/CFT worldsheet scattering problem and for the integrable one-dimensional Hubbard model. These systems are governed by an unconventional quasi-triangular superalgebra based on psu(2|2) which was shown in previous work to derive from the exceptional simple superalgebra d(2,1;epsilon) at small epsilon via the method of contraction and reduction.",
+   "In this work, we apply contraction and reduction to derive reflection matrices for the above systems in the classical limit from elementary ones. We show that the method is compatible with an abstract algebraic notion of k-matrices as group-like objects implementing reflection automorphisms.",
+   "We furthermore investigate the space of allowable parameters and find several inequivalent families of k-matrices in agreement with previous constructions in the AdS/CFT context."
+  ],
+  "authors": "Niklas Beisert and Danilo Lučić",
+  "arxiv_id": "2611.37542",
+  "kicker": "Lead Story · hep-th",
+  "deck": "34 pages"
+ },
+ "features": [
+  {
+   "headline": "A spectrum-first construction of the second massive open-string vertex in the pure spinor formalism",
+   "body": [
+    "We construct the unintegrated vertex operator at the second massive level of the ten-dimensional open superstring in the pure spinor formalism using a spectrum-first approach. Exploiting the tensor-product structure of the massive spectrum, we organize the physical states into parent and irreducible superfields and derive their superspace equations of motion.",
+    "We identify a system of fundamental massive superspace equations valid at arbitrary nonzero mass, from which the parent equations and their recursive theta expansions are obtained."
+   ],
+   "authors": "Chen Huang and Carlos R. Mafra",
+   "arxiv_id": "2611.37702",
+   "kicker": "Strings, Amplitudes & Supergravity · hep-th"
+  },
+  {
+   "headline": "Unique loop integrands of planar N=4 super Yang-Mills theory from soft and collinear factorization",
+   "body": [
+    "We ask to what extent soft and collinear factorization determines the loop integrand of planar N=4 super Yang-Mills theory. As a loop momentum becomes collinear with an external momentum, collinear factorization implies that the residue of the $L$-loop integrand is a universal factor times the $(L-1)$-loop integrand in the same helicity sector.",
+    "Following unpublished work of Caron-Huot and one of the authors, we give an on-shell derivation of this condition."
+   ],
+   "authors": "Dimitri Corradini and Johannes Henn",
+   "arxiv_id": "2611.37115",
+   "kicker": "Also in hep-th · hep-th"
+  },
+  {
+   "headline": "From A to B: Amplitudes for Bound Observables",
+   "body": [
+    "We set up a relativistically covariant perturbative formalism for the computation of classical bound-state observables. Our method applies when the bound bodies are sufficiently far apart.",
+    "Focusing on a proof of concept in electromagnetism, we demonstrate that waveforms are integrals over a rational function which is closely related to the integrand of standard scattering amplitudes. We determine the next-to-leading order electromagnetic waveform in an inspiral using our methods."
+   ],
+   "authors": "Majed Khalaf et al.",
+   "arxiv_id": "2611.37852",
+   "kicker": "Strings, Amplitudes & Supergravity · hep-th"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Field Theory & Symmetry",
+   "stories": [
+    {
+     "headline": "Reduced correlators and one-loop scattering in AdS",
+     "body": [
+      "We consider four-point functions of half-BPS operators in AdS$_{d+1}$/CFT$_d$ dual to scattering of gravitons in maximally supersymmetric theories and gluons in half-maximal supersymmetric theories. In even $d=4,6$, the superconformal Ward identities were previously solved by expressing the correlator as a differential operator acting on a reduced correlator, but in odd dimensions this construction becomes non-local due to fractional derivatives."
+     ],
+     "authors": "Shai M. Chester et al.",
+     "arxiv_id": "2611.37842"
+    },
+    {
+     "headline": "4D $\\mathcal{N} = 4$ String Islands and S-duality",
+     "body": [
+      "String islands with four-dimensional $\\mathcal N=4$ supersymmetry have no compactification moduli; their only continuous parameter is the complex axiodilaton. We construct a family of heterotic and type II islands as asymmetric orbifolds using symmetries of the Leech and $E_8$ lattices, respectively, and investigate their S-duality relations."
+     ],
+     "authors": "Héctor Parra De Freitas and Houri-Christina Tarazi",
+     "arxiv_id": "2611.37764"
+    },
+    {
+     "headline": "Transcendental structure of multi-loop massless two-point correlators and RG functions",
+     "body": [
+      "We present recent results on the $π$-dependent contributions to massless Euclidean two-point correlators, as well as to generic anomalous dimensions and $β$-functions. We review the derivation of a complete all-order expression for hatted single zeta values based on the Landau-Khalatnikov-Fradkin transformation [arXiv:1906.10930]."
+     ],
+     "authors": "N. Volchanskiy et al.",
+     "arxiv_id": "2611.37308"
+    },
+    {
+     "headline": "Edge resonances and random-matrix saturation of global-symmetry violation in a chaotic many-body system",
+     "body": [
+      "Chaotic dynamics is expected to violate any global symmetry that is not exact, and in black-hole-like systems the symmetry-violating amplitude is commonly estimated as a random sum over $e^{S}$ microstates, of size $e^{-S/2}$. We examine what this estimate does and does not capture in a controlled setting: a random-field Heisenberg chain with an exact $U(1)$ charge, broken by a transverse field of strength $λ$."
+     ],
+     "authors": "Ayanendu Dutta",
+     "arxiv_id": "2611.37488"
+    },
+    {
+     "headline": "Non-abelian lattice chiral symmetry from continuous anyon chains",
+     "body": [
+      "We construct (1+1)d quantum rotor lattice models with an exact non-abelian chiral symmetry and a tensor-product Hilbert space. Our construction applies the anyon-chain formalism to continuous symmetry categories with nontrivial 't Hooft anomalies.",
+      "Our models generalize the modified Villain model and descend directly from the categorical input of the anyon chain."
+     ],
+     "authors": "Christian Copetti",
+     "arxiv_id": "2611.36666"
+    }
+   ]
+  },
+  {
+   "name": "Gravity & Cosmology",
+   "stories": [
+    {
+     "headline": "Integration by parts and dlog differential equations for strongly mixed cosmological correlators",
+     "body": [
+      "We establish universal formulas for recursive integration-by-parts reduction and $\\mathrm{d}\\log$ differential equations to compute inflationary correlators in strongly mixed regimes, including cases with unequal sound speeds. In this regime, the solutions of the equations of motion are no longer Hankel functions."
+     ],
+     "authors": "Pratik Chattopadhyay et al.",
+     "arxiv_id": "2611.37144"
+    },
+    {
+     "headline": "Charged quantum solitons",
+     "body": [
+      "We extend our recent work on the construction of horizonless solutions describing the quantum backreaction of thermal fields in AdS$_3$ to include charged matter. The solutions are obtained from branes in charged C-metric solutions.",
+      "We show that the charged C-metric goes into itself under a double analytic continuation, under which our solutions are related to the previously studied charged quantum BTZ solutions."
+     ],
+     "authors": "Yuvraj Dhunna et al.",
+     "arxiv_id": "2611.36576"
+    }
+   ]
+  },
+  {
+   "name": "Also in hep-th",
+   "stories": [
+    {
+     "headline": "$\\mathcal{N}=2^*$ Partition Function on $\\mathbb{S}^4$ and Gauss-deformed Zeta functions",
+     "body": [
+      "Using localisation techniques, the partition function of $\\mathcal{N}=2^*$ Super-Yang-Mills theory on $\\mathbb{S}^4$ with gauge group $U(2)$, can be computed explicitly in integral form. At any fixed order in the mass expansion, its contributions take the form of asymptotic series in the gauge coupling, with vanishing radius of convergence."
+     ],
+     "authors": "Timothé Alezraa et al.",
+     "arxiv_id": "2611.37723"
+    }
+   ]
+  },
+  {
+   "name": "Across the Border",
+   "note": "Papers whose primary category is not hep-th (mostly gr-qc), cross-listed into it",
+   "stories": [
+    {
+     "headline": "Toward Dirac Quantization of Teleparallel Gravity with a Coframe-Spin-Connection Pair",
+     "body": [
+      "We develop a branchwise canonical framework for teleparallel $F(T)$ gravity with an independent coframe, Lorentz connection, flatness multiplier, and Levi-Civita-coupled Dirac field. Following the algebraic BF and fermionic second-class reductions, the coframe Hessian is classified into ranks $\\{0,1,5,6,7\\}$."
+     ],
+     "authors": "Alexandre Landry",
+     "arxiv_id": "2611.36580"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "headline": "On massless RSOS flows",
+   "text": "We reconsider deformations of massless RSOS scattering theories, leading to various RG flows.",
+   "arxiv_id": "2611.36625",
+   "authors": "Máté Lencsés and Karolina S. Trombitás",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Painlevé VI and orthogonal polynomials with discontinuous weights in stationary axisymmetric gravity",
+   "text": "We investigate stationary axisymmetric vacuum solutions of Einstein's equations and their connection to Painlevé VI.",
+   "arxiv_id": "2611.36667",
+   "authors": "Adriano de Medeiros da Silva and A. R. Melikyan",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Precision tests of the AdS/CFT correspondence",
+   "text": "This thesis explores various aspects of precision holography through the study of supersymmetric quantum field theories and their gravitational duals.",
+   "arxiv_id": "2611.37641",
+   "authors": "Xuao Zhang",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "Resonance windows in rapidly collapsing false vacuum bubbles",
+   "text": "A collapsing bubble of true vacuum does not necessarily disappear: it can bounce and expand indefinitely, triggering the decay of the false vacuum.",
+   "arxiv_id": "2611.37463",
+   "authors": "João G. F. Campos et al.",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Gauge Fields in Neural Network Field Theory",
+   "text": "We extend the neural network field theory correspondence, which has been used to realize scalar fields and fermions as ensembles of random neural networks, to the setting of Abelian gauge fields.",
+   "arxiv_id": "2611.36751",
+   "authors": "Christian Ferko et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "W-symmetries, anomalies and heterotic backgrounds with $G_2$ holonomy",
+   "text": "Heterotic sigma models on backgrounds with $G_2$ holonomy admit a class of symmetries generated by forms that are covariantly constant with respect to a connection with skew-symmetric torsion.",
+   "arxiv_id": "2611.37865",
+   "authors": "Loukas Grimanellis",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Flavor Symmetry Breaking and the Fate of the First-Order Chaos-Integrability Transition in Multi-Flavor Double-Scaled SYK",
+   "text": "We study the fate of the first-order chaos-integrability transition of the Berkooz-Brukner-Jia-Mamroud (BBJM) model when the integrable sector is replaced by $d$ commuting-SYK flavors that do not commute with one another, i.e. the $d$-commuting construction of Gao, Lin and Peng.",
+   "arxiv_id": "2611.37620",
+   "authors": "Hao Dai et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Thermal and Casimir Effects of a Scalar Field in a Gravitational-Wave Background",
+   "text": "The article deals with the thermal and Casimir properties of a massless scalar field in a linearized gravitational-wave background.",
+   "arxiv_id": "2611.37255",
+   "authors": "A. F. Santos et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Explicit bounds in elliptic Calabi-Yau threefolds: dialogues between physics and geometry",
+   "text": "We review explicit bounds on the tensor and the abelian vector sectors of six-dimensional $\\mathcal N=(1,0)$ supergravity, with an emphasis on their geometric derivation in F-theory and their physical interpretation in the effective-theoretic setting.",
+   "arxiv_id": "2611.37923",
+   "authors": "Seung-Joo Lee",
+   "section": "Strings, Amplitudes & Supergravity"
+  }
+ ],
+ "footer": "Text is excerpted verbatim from the authors’ abstracts as posted on arXiv and has not been peer reviewed. Follow the links for the full papers.",
+ "title": "The arXiv Gazette",
+ "tagline": "All the preprints fit to print",
+ "date": "Monday, November 30, 2026",
+ "edition": "No. 24 · Morning Edition",
+ "categories": [
+  "hep-th",
+  "gr-qc (cross-lists)"
+ ],
+ "stats": {
+  "Papers scanned": "22",
+  "hep-th primary": "21",
+  "gr-qc cross-lists": "1",
+  "Papers covered": "22"
+ }
+}
