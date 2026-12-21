@@ -1,0 +1,412 @@
+{
+ "lead": {
+  "headline": "Spectra and Correlators in the 3d Ising CFT",
+  "body": [
+   "We continue studying the conformal bootstrap of the 3d Ising CFT using four-point functions of $σ$, $ε$, and the stress tensor $T$. By imposing stronger, self-consistent gap assumptions and increasing the derivative order to $Λ=51$, we improve the precision of the leading scaling dimensions and OPE coefficients by nearly an order of magnitude.",
+   "We extract extremal spectra over the allowed region using a new clustering algorithm for identifying stable operators, obtaining estimates for the dimensions and OPE coefficients of numerous irrelevant operators. Comparing extremal spectra obtained with and without the stress tensor, we find excellent agreement at low scaling dimensions but significant discrepancies in subleading Regge trajectories.",
+   "This illustrates a limitation of the extremal functional method in regions of the spectrum populated by multi-twist operators."
+  ],
+  "authors": "Cyuan-Han Chang et al.",
+  "arxiv_id": "2612.29505",
+  "kicker": "Lead Story · hep-th",
+  "deck": "45 pages + appendices, 17 figures, 12 tables"
+ },
+ "features": [
+  {
+   "headline": "Weak Gravity and Causal Electrodynamics",
+   "body": [
+    "For generic theories of non-linear electrodynamics (NLED), spherically-symmetric extreme charged black-hole solutions of the Einstein-NLED equations have mass and entropy functions of charge that are restricted by NLED causality. Extending previous results on these restrictions, we show that both mass and entropy are super-additive functions for both flat and anti-de Sitter asymptotics, and we explore implications for ``weak gravity'' conjectures."
+   ],
+   "authors": "Jorge G. Russo and Paul K. Townsend",
+   "arxiv_id": "2612.29819",
+   "kicker": "Gravity & Cosmology · hep-th"
+  },
+  {
+   "headline": "AdS Virasoro-Shapiro Order 3: Return of the Integrability",
+   "body": [
+    "The AdS Virasoro-Shapiro amplitude has long supplied data for integrability; here integrability returns the favour. We determine the third curvature correction to the four-graviton amplitude of type~IIB string theory on AdS$_5\\times$S$^5$.",
+    "Unlike at lower orders, the result is not fixed by the bootstrap alone: we complete it with world-sheet data, a new structural high-energy constraint, observed universality of the leading zeta terms of some conformal data, and, crucially, the dimensions of various states and the slope of the structure constants of twist-two operators from integrability."
+   ],
+   "authors": "Simon Ekhammar et al.",
+   "arxiv_id": "2612.29535",
+   "kicker": "Field Theory & Symmetry · hep-th"
+  },
+  {
+   "headline": "A Frontier de Sitter model in M theory",
+   "body": [
+    "We present an explicit de Sitter model in M theory developed with a frontier OpenAI model. It incorporates key contributions to the human literature from multiple research groups, put together cleanly in a novel way by AI.",
+    "Stabilization is two-tiered, working throughout with internal fields matched consistently to local sources. First the negative tension of OM5 planes nearly cancels the positive energies of a negatively curved twisted torus and the flux required by the localized OM5 charge."
+   ],
+   "authors": "G. Bruno De Luca et al.",
+   "arxiv_id": "2612.30255",
+   "kicker": "Gravity & Cosmology · hep-th"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Field Theory & Symmetry",
+   "stories": [
+    {
+     "headline": "Building Better Bases for the Amplitude Bootstrap",
+     "body": [
+      "We discuss methods to find sparser systems of linear equations, particularly geared toward the amplitude bootstrap. In this approach, bases of polylogarithmic functions, or their symbols, are constructed iteratively in the weight (number of integrations).",
+      "The matrix relating two bases at successive weights can be improved iteratively."
+     ],
+     "authors": "Haotian Cao et al.",
+     "arxiv_id": "2612.29851"
+    },
+    {
+     "headline": "Multiscalar Field Theories at Large $N$: Combinatorial, Functional and Conformal Methods",
+     "body": [
+      "The large-$N$ limit is one of the few controlled non-perturbative approximations in quantum field theory. This review presents the large-$N$ limit of Euclidean scalar field theories with quartic interactions, in vector, matrix and tensor incarnations, from the point of view of the methods that make it tractable rather than of the results obtained."
+     ],
+     "authors": "Dario Benedetti",
+     "arxiv_id": "2612.30483"
+    },
+    {
+     "headline": "Gauge theory on Lorentzian twist-noncommutative superspace",
+     "body": [
+      "We construct noncommutative gauge theories in Lorentzian $\\mathcal{N}=1$ superspace, extending previous bosonic constructions to Drinfel'd twists involving supercharges. Our construction applies to all unitary unimodular twists for the $\\mathcal{N}=1$ super-Poincaré(-Weyl) algebra, giving $\\star$-gauge-invariant deformations of super-Yang-Mills theory coupled to matter, in particular $\\mathcal{N}=4$ SYM."
+     ],
+     "authors": "Julio Cabello Gil and Stijn J. van Tongeren",
+     "arxiv_id": "2612.29540"
+    },
+    {
+     "headline": "Central charge of the induced gauge theory for the Higgs-branch CFT$_2$",
+     "body": [
+      "Witten's induced gauge theory describes the Higgs-branch CFT$_2$ of the two-dimensional $\\mathcal{N}=(4,4)$ $U(N_c)$ theory with $N_f$ fundamental hypermultiplets and one adjoint hypermultiplet. We calculate the central charge of this CFT from the two-point function of its stress tensor, at fixed $N_c$ and large $N_f$, and find $c_L=c_R=6N_cN_f+O(N_c^3/N_f)$."
+     ],
+     "authors": "Bogdan Stefański",
+     "arxiv_id": "2612.30887"
+    },
+    {
+     "headline": "Four-point functions with quarter-BPS operators in $\\mathcal{N}=4$ SYM",
+     "body": [
+      "We study four-point correlators in $\\mathcal{N}=4$ super Yang--Mills theory with gauge group $SU(N)$ at strong coupling and large $N$. We consider the family $\\langle \\mathcal O_{1/4}\\bar{\\mathcal O}_{1/4}\\bar{\\mathcal O}_p\\mathcal O_p\\rangle$, where $\\mathcal O_{1/4}$ is the lightest quarter-BPS operator and $\\mathcal O_p$ is a single-particle half-BPS operator of dimension $p$."
+     ],
+     "authors": "Stefano Giusto et al.",
+     "arxiv_id": "2612.31317"
+    }
+   ]
+  },
+  {
+   "name": "Strings, Amplitudes & Supergravity",
+   "stories": [
+    {
+     "headline": "Massive amplitude relations in type IIB superstring theory",
+     "body": [
+      "We derive new relations between the tree-level and one-loop kinematic factors of four-point amplitudes involving one first-massive-level state and three massless states of type IIB superstring theory. We show that the polarization dependence of previously observed amplitude relations is a consequence of the charge content of the external states and the charge dependence of the amplitude relations."
+     ],
+     "authors": "Carlos R. Mafra",
+     "arxiv_id": "2612.31340"
+    },
+    {
+     "headline": "Following Black Hole microstates in the D1D5 system",
+     "body": [
+      "We study the D1--D5 CFT associated with compactification on $T^4$ to second order in the conformal perturbation theory about the orbifold point. We show that the entries of the Hamiltonian matrix, up to an overall factor, are polynomials in the rank $N=N_{D1}N_{D5}$."
+     ],
+     "authors": "Chi-Ming Chang and Haoyu Zhang",
+     "arxiv_id": "2612.30005"
+    }
+   ]
+  },
+  {
+   "name": "Holography & Gauge/Gravity",
+   "stories": [
+    {
+     "headline": "Adelic sigma models and $L$-functions",
+     "body": [
+      "This paper introduces adelic sigma models, in which a particle moves on an adelic homogeneous space and where the diagonal rational symmetry is gauged. We give a self-contained account of the number theory behind these models and obtain their partition functions in terms of $L$-functions."
+     ],
+     "authors": "Sean A. Hartnoll and Ming Yang",
+     "arxiv_id": "2612.30019"
+    }
+   ]
+  },
+  {
+   "name": "Across the Border",
+   "note": "Papers whose primary category is not hep-th (mostly gr-qc), cross-listed into it",
+   "stories": [
+    {
+     "headline": "Geodesics of the three-charge rotating AdS black hole in five dimensions in closed form",
+     "body": [
+      "The general non-extremal rotating black hole of five-dimensional $U(1)^{3}$ gauged supergravity, with three unequal charges and two unequal rotation parameters, is known to have a separable Hamilton-Jacobi equation for null geodesics and, in a string frame, for massive particles, but its orbits have not been integrated."
+     ],
+     "authors": "Özgür Sarıoğlu",
+     "arxiv_id": "2612.30563"
+    },
+    {
+     "headline": "Quantum Geometry of the Light Cone: Non-Perturbative Quantisation of the Gravitational Constraint Algebra",
+     "body": [
+      "In this research, we continue our programme of a non-perturbative quantisation of gravity on a null surface. For each null ray, we identify an auxiliary conformal field theory (CFT) that carries a representation of the classical constraints of general relativity on a null surface."
+     ],
+     "authors": "Charalampos Theofilis and Wolfgang Wieland",
+     "arxiv_id": "2612.29682"
+    },
+    {
+     "headline": "Minkowski cores in regular black holes: a geometric classification of convergence conditions",
+     "body": [
+      "We investigate how static and spherically symmetric, asymptotically flat regular black holes with Minkowski core and $g_{tt}g_{rr}=-1$ violate the hypothesis of the Hawking--Penrose singularity theorem on convergence conditions. Expressing these conditions in terms of the first and second derivatives of the Misner--Sharp mass function, we prove -- at a purely geometric level and, thus, independently of the underlying dynamics -- that those with a positive leading analytic mass term must violate the null convergence condition (NCC) throughout a neighborhood of the center, unlike geometries with de Sitter core, which are only required to violate the timelike convergence condition (TCC)."
+     ],
+     "authors": "Antonio Panassiti and Stefano Liberati",
+     "arxiv_id": "2612.31325"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "headline": "An exact solution to the three-dimensional Ising model: the arithmetic construction",
+   "text": "We give an exact solution for the dimensionless pressure of the three-dimensional Ising model with ferromagnetic nearest-neighbour interactions on the simple cubic lattice.",
+   "arxiv_id": "2612.31314",
+   "authors": "Jinzheng Li et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Higher-form dualities for 2+1-dimensional stochastic fluids",
+   "text": "We show that the fluctuating hydrodynamics of an ordinary dissipative fluid can be written exactly as a (non-uniform) higher-form gauge theory.",
+   "arxiv_id": "2612.31217",
+   "authors": "Avik Banerjee et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Spectral Convergence and Continuum Gap Persistence in Yang-Mills Theory",
+   "text": "We give a conditional mass-gap theorem for the local gauge-invariant fields of four-dimensional pure Yang-Mills theory.",
+   "arxiv_id": "2612.30552",
+   "authors": "Arshid Shabir et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Jumpstarting the symbol bootstrap in planar $\\mathcal{N}=4$ super Yang-Mills theory",
+   "text": "We develop a symmetry-adapted method for the symbol bootstrap in planar $\\mathcal{N}=4$ super Yang-Mills theory.",
+   "arxiv_id": "2612.29512",
+   "authors": "Song He et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Conifold Cartography and Monodromy Staircases in the Flux Landscape",
+   "text": "We develop scalable methods for constructing flux compactifications of Type IIB string theory on orientifolds of Calabi-Yau threefold hypersurfaces in which a subset of complex structure moduli are stabilised close to conifold loci.",
+   "arxiv_id": "2612.31213",
+   "authors": "Andreas Schachner",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Integrable structures from holomorphic Chern-Simons",
+   "text": "We investigate the Hamiltonian structures underlying integrability in a class of four-dimensional field theories that can be obtained from holomorphic Chern-Simons theory on twistor space.",
+   "arxiv_id": "2612.31189",
+   "authors": "Dimitrios Chatzis et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Radial null defocusing and local black hole-to-white hole transitions from positive energy radiation",
+   "text": "In a class of spherical effective gravity theories, radial null focusing is governed by the response of the geometric Misner-Sharp mass $m_{\\mathrm{MS}}$ to the enclosed canonical mass $M$ at fixed areal radius $R$, $G_{\\mathrm{eff}}=G\\partial_M(2m_{\\mathrm{MS}})|_R$. (primary category gr-qc)",
+   "arxiv_id": "2612.30635",
+   "authors": "Hongguang Liu and Ioannis Soranidis",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Odd- and even-parity stability of black holes with purely radial vector fields",
+   "text": "Compact objects in Hellings-Nordtvedt vector-tensor theory with a bumblebee-type potential provide a promising avenue for probing spontaneous Lorentz symmetry breaking in the strong-field regime. (primary category gr-qc)",
+   "arxiv_id": "2612.30198",
+   "authors": "Zhong-Xi Yu et al.",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Stasis in the string landscape",
+   "text": "A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation.",
+   "arxiv_id": "2612.31355",
+   "authors": "Muthusamy Rajaguru and Flavio Tonioni",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Universality and anisotropy of long-distance holographic entanglement in the holographic Weyl--$Z_2$ semimetal",
+   "text": "We investigate how universal low-energy physics constrains the spatial organization of quantum entanglement at large distances.",
+   "arxiv_id": "2612.30275",
+   "authors": "Xiantong Chen et al.",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "Bootstrapping Matrix Quantum Mechanics with Localisation: From BMN to BFSS",
+   "text": "How does the BFSS bound state emerge from the two ground states of the $N=2$ BMN matrix model?",
+   "arxiv_id": "2612.29514",
+   "authors": "José Matos et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Radiative memory from light-front constraints in phase space",
+   "text": "The memory effect is a permanent change of the radiative field of a massless theory that persists after a burst of radiation has passed. (primary category gr-qc)",
+   "arxiv_id": "2612.31247",
+   "authors": "Francesco Gozzini and David Maibach",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Matsubara modes of Kerr black holes: Bounce radii and convergence thresholds",
+   "text": "We study the convergence of Matsubara mode sums arising from the horizon decomposition of the radial Teukolsky Green's function in Kerr spacetime. (primary category gr-qc)",
+   "arxiv_id": "2612.31043",
+   "authors": "Hayato Motohashi",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Use of the Kerr-Schild Form to Address Integrability of Charges in Kerr-anti-de Sitter",
+   "text": "Gibbons, Perry and Pope (GPP) found that the first law of black hole thermodynamics for Kerr-anti-de Sitter (Kerr-AdS) is satisfied in an asymptotically nonrotating frame, but not in an asymptotically rotating one. (primary category gr-qc)",
+   "arxiv_id": "2612.29712",
+   "authors": "William Ballik",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Loss of hyperbolicity at arbitrarily small curvature in the $D\\to4$ scalar--tensor Einstein--Gauss--Bonnet theory",
+   "text": "We construct spherical vacuum solutions of scalar--tensor $D\\to4$ Einstein--Gauss--Bonnet gravity in which the radial dilaton equation changes from hyperbolic to elliptic at arbitrarily small curvature and dilaton derivatives. (primary category gr-qc)",
+   "arxiv_id": "2612.29560",
+   "authors": "Cendikiawan Suryaatmadja",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Mirrors of Reid's pagodas from five-brane webs with seven-branes",
+   "text": "Webs of 5-branes that can terminate on 7-branes are Leung-Vafa dual to non-toric local Calabi-Yau threefolds.",
+   "arxiv_id": "2612.31261",
+   "authors": "Andrés Collinucci",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "A toy model for finite gravitational algebras from finite clocks",
+   "text": "The gravitational crossed product is a hyperfinite type II factor, which represents a step between the properly infinite local QFT algebras and hypothesised finite dimensional non-perturbative gravitational algebras.",
+   "arxiv_id": "2612.31257",
+   "authors": "Robin Simmons",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Embracing Complexity: A prescription to live with complex extensions of gravity",
+   "text": "We study complex extensions of gravitational theories within a perturbative framework.",
+   "arxiv_id": "2612.29765",
+   "authors": "Stephon Alexander and Anamaria Hell",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "The 2-loop 3-point integral with 4 propagators",
+   "text": "Using methods from combinatorial geometry, we derive analytic representations of the Feynman integral on each connected component of its domain of definition.",
+   "arxiv_id": "2612.29756",
+   "authors": "Tai-Fu Feng et al.",
+   "section": "Also in hep-th"
+  },
+  {
+   "headline": "A mass threshold for radial conformal symmetry in a Clifford particle model",
+   "text": "A relativistic particle with a Clifford-valued momentum can carry internal degrees of freedom that its Poincaré charges do not determine.",
+   "arxiv_id": "2612.29526",
+   "authors": "Rosevaldo de Oliveira and Matheus Ferreira de Jesus",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Infrared Triangle at Finite Distance",
+   "text": "We show an avatar of the \"infrared triangle\" of asymptotic symmetries, soft theorems, and the memory effect, on subregions in non-Abelian gauge theory.",
+   "arxiv_id": "2612.29502",
+   "authors": "Philipp A. Hoehn et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "An Applicability Criterion for Relativistic Fluids: From Multipole Dynamics to Neutrino Decoupling",
+   "text": "The conventional Knudsen number neither distinguishes between relativistic fluid closures nor quantifies their errors, whereas solving the full Boltzmann hierarchy is often unnecessarily expensive. (primary category gr-qc)",
+   "arxiv_id": "2612.31233",
+   "authors": "Xiao-Lin Li et al.",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Horizon and bulk in the dynamical tidal response of black holes in cubic gravity",
+   "text": "For a Schwarzschild black hole, horizon absorption fixes the leading logarithmic running of the polar tidal response. (primary category gr-qc)",
+   "arxiv_id": "2612.30918",
+   "authors": "Edilberto O. Silva",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Living with strongly hyperbolic interacting ghosts",
+   "text": "In modifying the theory of gravity, as well as when trying to account for the cosmological data, we often encounter dynamical ghosts in our theoretical models. (primary category gr-qc)",
+   "arxiv_id": "2612.30584",
+   "authors": "Alexey Golovnev",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Opening a Great Portal: entanglement-changing process by Euclidean wormholes in anti-de Sitter space",
+   "text": "We first observe two analytic continuations of Euclidean solutions with a positive cosmological constant. (primary category gr-qc)",
+   "arxiv_id": "2612.30096",
+   "authors": "Pisin Chen et al.",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "About shock-waves and the semi-classical high energy limit of higher derivative gravities",
+   "text": "The eikonal limit for non local theories of gravity is studied, for the scattering of two particles with energies much larger than its mass. (primary category gr-qc)",
+   "arxiv_id": "2612.29717",
+   "authors": "O. Santillán",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Emergent structure of the action landscape learned from data",
+   "text": "Energy-based diffusion models probe the collective structure of complex data through a learned action functional.",
+   "arxiv_id": "2612.30226",
+   "authors": "Jinyang Li et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "One-loop effective potential for the non-local scalar electrodynamics",
+   "text": "We study the one-loop effective potential for the non-local scalar electrodynamics in which both the gauge and scalar kinetic sectors are modified by exponential operators that introduce two energy scales $Λ_{1}$ and $Λ_{2}$, respectively.",
+   "arxiv_id": "2612.31269",
+   "authors": "M. J. Neves",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Complete D3-brane actions at order $(α')^2$",
+   "text": "We determine the corrections at order $(α')^2$ to the bosonic Dirac-Born-Infeld and Wess-Zumino actions of a single D3-brane at disk level, up to and including four fields.",
+   "arxiv_id": "2612.31208",
+   "authors": "Federico Compagnin and Andreas Schachner",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Thermodynamic Topology, Photon Spheres and Shadows of Schwarzschild Black Holes from a Generalized Uncertainty Principle",
+   "text": "In this paper, based on the spacetime metric deformation induced by the generalized uncertainty principle (GUP), we investigate the thermodynamic topology, photon sphere and shadow of a deformed Schwarzschild black hole, and employ Duan's topological current method to explore the influence of the GUP correction parameter on the topology of the photon sphere.",
+   "arxiv_id": "2612.30222",
+   "authors": "Shan-Xia Bao et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "A note on one-loop MHV diagrams",
+   "text": "We revisit the reference-spinor independence of one-loop MHV diagrams.",
+   "arxiv_id": "2612.29658",
+   "authors": "Andreas Brandhuber and Gabriele Travaglini",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Fuzzballs and ensemble inequivalence",
+   "text": "We study the quantum-mechanical description of fuzzball geometries in terms of coherent states, both in the canonical and in the microcanonical ensemble.",
+   "arxiv_id": "2612.29552",
+   "authors": "Vladan Djukic and Yixuan Li",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Information measures for a Dirac field in $1+1$ dimensions with semitransparent defects",
+   "text": "We compute the defect contribution to the Rényi and von Neumann entropies of a massless Dirac field in $1+1$ dimensions.",
+   "arxiv_id": "2612.29511",
+   "authors": "Nicolás Abate et al.",
+   "section": "Also in hep-th"
+  },
+  {
+   "headline": "On interacting $4d,\\, {\\cal N}=1$ superfield model of tensor hierarchy",
+   "text": "We consider the $4d$, ${\\cal N}=1$ supersymmetric tensor hierarchy, which bosonic content extends the one obtained by Scherk and Schwarz by dimensional reduction of a $3$-form on a group manifold.",
+   "arxiv_id": "2612.30591",
+   "authors": "Ioseph Buchbinder and Nikolay Kozyrev",
+   "section": "Field Theory & Symmetry"
+  }
+ ],
+ "footer": "Text is excerpted verbatim from the authors’ abstracts as posted on arXiv and has not been peer reviewed. Follow the links for the full papers.",
+ "title": "The arXiv Gazette",
+ "tagline": "All the preprints fit to print",
+ "date": "Monday, December 21, 2026",
+ "edition": "No. 32 · Morning Edition",
+ "categories": [
+  "hep-th",
+  "gr-qc (cross-lists)"
+ ],
+ "stats": {
+  "Papers scanned": "49",
+  "hep-th primary": "35",
+  "gr-qc cross-lists": "14",
+  "Papers covered": "49"
+ }
+}
