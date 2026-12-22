@@ -1,0 +1,607 @@
+{
+ "lead": {
+  "headline": "The $U(1)$-$θ$ Tension and Infrared Dynamics of a Fermionic $CP^{N-1}$ Model",
+  "body": [
+   "We discuss the interplay of the axial anomaly, the $θ$ angle and chiral symmetry in a two-dimensional $CP^{N-1}$ model with $N_g$ generations of $N_f$ flavours of fermions and an attractive four-fermion interaction, a theory that shares with QCD the $U(1)$ problem, a counterpart of the strong-CP problem and $θ$ dependence. We do so by integrating out the fundamental fields at large but finite $N$ and identifying the infrared theory as the $SU(N_f)_{N_g}$ Wess-Zumino-Witten model deformed by the fermion mass.",
+   "We first show that the anomaly gives the pseudoscalar singlet the mass $m_{η'}^2=12N_gN_fm^2/N$, with $m$ the mass of the $z$ quanta, and screens $θ$ in the chiral limit, while the continuous chiral symmetry stays unbroken with no condensate."
+  ],
+  "authors": "Paolo Di Vecchia et al.",
+  "arxiv_id": "2612.32506",
+  "kicker": "Lead Story · hep-th",
+  "deck": "40 pages, 6 tables"
+ },
+ "features": [
+  {
+   "headline": "Yang-Mills and Gravity from Grassmannians",
+   "body": [
+    "Cosmological correlators of gluons and gravitons are notoriously complicated, but simplify substantially in Grassmannian space, where the de Sitter isometries are manifest. We extend this framework to five points, where the analogs of Mandelstam invariants become quadratic in the Grassmannian minors, and we identify the minors that control the factorization channels and the energy singularities of tree-level correlators."
+   ],
+   "authors": "Mattia Arundine et al.",
+   "arxiv_id": "2612.31480",
+   "kicker": "Strings, Amplitudes & Supergravity · hep-th"
+  },
+  {
+   "headline": "AdS Virasoro-Shapiro Order 4: A New Hope",
+   "body": [
+    "We determine the fourth curvature correction to the four-graviton amplitude of type IIB string theory on AdS5 x S5. Two complementary approaches recently yielded the third correction.",
+    "Alday used the classical world-sheet saddle to simplify the integrand, while we supplemented the world-sheet bootstrap with additional integrability data. Here we combine these approaches and propose a model for one-loop fluctuations around the saddle."
+   ],
+   "authors": "Simon Ekhammar et al.",
+   "arxiv_id": "2612.35480",
+   "kicker": "Field Theory & Symmetry · hep-th"
+  },
+  {
+   "headline": "EFTs in de Sitter: Limits on Locality and a Path towards Positivity",
+   "body": [
+    "The physical requirements of unitarity and causality place powerful constraints on the space of consistent quantum effective field theories (EFTs). The direct extension of one such class of constraints, positivity bounds, from Minkowski to de Sitter space is challenged by the different notions of decoupling and locality that arise due to the time dependence of the de Sitter background carried by $H$.",
+    "For instance, integrating out heavy physics at mass scale $Λ$ generates effects in the effective action that are non-perturbative in $H/Λ$, with no analogue in Minkowski space."
+   ],
+   "authors": "Mariana Carrillo Gonzalez et al.",
+   "arxiv_id": "2612.35392",
+   "kicker": "Gravity & Cosmology · hep-th"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Gravity & Cosmology",
+   "stories": [
+    {
+     "headline": "The chaotic metric near an extremely compact object",
+     "body": [
+      "We consider the metric outside an exotic compact object (ECO) which has a very high redshift at its surface. Far from the ECO surface, the multipole moments of the ECO are described by linear perturbations to the Schwarzschild geometry.",
+      "We argue that as we approach the ECO surface, the nonlinearity of the vacuum Einstein equations gives rise to a chaotic metric analogous to the BKL oscillations which have been conjectured for cosmology near the big bang."
+     ],
+     "authors": "Shokoufe Faraji and Samir D. Mathur",
+     "arxiv_id": "2612.33604"
+    },
+    {
+     "headline": "Gravitational Radiation from Extreme-Mass-Ratio Encounters to All Orders in Velocity",
+     "body": [
+      "We present the first analytic self-force calculation of a gravitational waveform with full velocity dependence. For a compact object scattering off a Schwarzschild black hole, we compute the quadrupolar waveform in retarded time at first order in the mass ratio."
+     ],
+     "authors": "Sara Maggio et al.",
+     "arxiv_id": "2612.35386"
+    },
+    {
+     "headline": "A non-perturbative cosmological collider",
+     "body": [
+      "We consider a massless fermion coupled to the Schwinger model via a quartic current-current interaction on a fixed de Sitter background. After computing the exact generating functional of massless fermion correlations, we employ it to compute the two and four point functions non-perturbatively."
+     ],
+     "authors": "Tarek Anous et al.",
+     "arxiv_id": "2612.31475"
+    }
+   ]
+  },
+  {
+   "name": "Field Theory & Symmetry",
+   "stories": [
+    {
+     "headline": "Type IIB charge operators on pure spinor BRST cohomology",
+     "body": [
+      "We construct a momentum-dependent $U(1)$ charge operator for the type IIB superstring in terms of the left- and right-moving spacetime supersymmetry charges of the pure spinor formalism. The operator commutes with the BRST charge and is well defined on the cohomology of both massless and massive states."
+     ],
+     "authors": "Carlos R. Mafra",
+     "arxiv_id": "2612.33514"
+    },
+    {
+     "headline": "Symmetry Aware Neural Quantum States for the SU(2) Minimal BMN",
+     "body": [
+      "We study the ground state and low-lying spectrum of the $SU(2)$ minimal BMN matrix model using neural quantum states. We construct a variational ansatz that implements the symmetries through a basis of invariant trace operators and incorporates the expected large-field scaling through a WKB-inspired envelope."
+     ],
+     "authors": "Giuseppe Carleo et al.",
+     "arxiv_id": "2612.31492"
+    },
+    {
+     "headline": "Transcendental Double Field Theory: $α'^{\\,3}\\,ζ(3)$",
+     "body": [
+      "We report on an AI-generated construction of a generalized metric formulation of double field theory for the universal $α'^{\\,3}$ corrections of string theory with transcendental coefficient $ζ(3)$."
+     ],
+     "authors": "Olaf Hohm et al.",
+     "arxiv_id": "2612.33789"
+    },
+    {
+     "headline": "On the classification of defects",
+     "body": [
+      "We classify defects in quantum field theory and quantum gravity according to how they respond to a change of structures on their normal bundles. For framings, the classification is in terms of the dual of the homotopy groups of spheres, which we study in detail."
+     ],
+     "authors": "Du Pei and Pavel Putrov",
+     "arxiv_id": "2612.31477"
+    }
+   ]
+  },
+  {
+   "name": "Strings, Amplitudes & Supergravity",
+   "stories": [
+    {
+     "headline": "Conformal manifolds of $\\mathcal{N}=1$ orbifold theories - Part II: Special loci and the swampland",
+     "body": [
+      "Motivated by general quantum gravity principles, we investigate the appearance of BPS towers near special loci on the conformal manifold of four-dimensional ${\\cal N}=1$ orbifold theories. Their conformal manifolds are generated by gauge-coupling and superpotential deformations and feature two classes of special loci, decoupling limits and symmetry-enhancement loci."
+     ],
+     "authors": "Fabio Mantegazza et al.",
+     "arxiv_id": "2612.31479"
+    }
+   ]
+  },
+  {
+   "name": "Across the Border",
+   "note": "Papers whose primary category is not hep-th (mostly gr-qc), cross-listed into it",
+   "stories": [
+    {
+     "headline": "Asymmetric binary modelling beyond vacuum GR: the interplay between scalar cloud and scalar charge",
+     "body": [
+      "Asymmetric binaries, such as extreme-mass-ratio inspirals, provide natural laboratories to probe both deviations from vacuum General Relativity and the astrophysical environments in which such binaries reside. We study the interplay between a scalar charge endowing the secondary body and an environmental scalar cloud surrounding the primary, motivated respectively by extensions of General Relativity and by ultra-light bosonic clouds that could form via superradiance."
+     ],
+     "authors": "Andrea Maselli et al.",
+     "arxiv_id": "2612.31478"
+    },
+    {
+     "headline": "Anisotropic ghosts in cosmological and quasitopological gravities",
+     "body": [
+      "Higher-curvature gravities generally propagate more degrees of freedom than general relativity. Cosmological and quasitopological gravities, however, are designed to keep second-order equations on Friedmann-Lemaître-Robertson-Walker (FLRW) and static spherically symmetric backgrounds, respectively, and thus open purely geometric routes to inflation and regular black holes."
+     ],
+     "authors": "Carlos Pastor-Marcos",
+     "arxiv_id": "2612.35122"
+    },
+    {
+     "headline": "Heat capacity and thermal expansion of Debye crystals in Snyder type",
+     "body": [
+      "Extending our previous analysis of Einstein crystals in noncommutative Snyder background \\cite{pachol2026einstein}, we investigate the thermodynamic consequences of noncommutative background influencing the Debye model of lattice vibrations. We show that while the conventional cubic temperature dependence of the low-temperature heat capacity is preserved at leading order, Snyder (or GUP)-type models generate a correction proportional to the fourth power of temperature."
+     ],
+     "authors": "Anna Pachoł and Aneta Wojnar",
+     "arxiv_id": "2612.34383"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "headline": "Duality shapes Regge trajectories: Convexity and Nevanlinna-Pick positivity",
+   "text": "We use the principle of duality to constrain the spectrum of higher-spin theories with meromorphic, crossing-symmetric amplitudes.",
+   "arxiv_id": "2612.35453",
+   "authors": "Avik Banerjee et al.",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Dirac pair production by a smoothly rounded exponential electric pulse",
+   "text": "We study Dirac pair production by a smooth regularisation of the symmetric exponential peak field, $E_c(t)=E_0e^{-|t|/a}$.",
+   "arxiv_id": "2612.34626",
+   "authors": "Víctor M. Villalba",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Noncommutative curvature and phase structure: an exactly solvable quartic matrix model",
+   "text": "We isolate the effect of noncommutative curvature on the phase structure of the Grosse--Wulkenhaar model.",
+   "arxiv_id": "2612.35490",
+   "authors": "Dragan Prekrat and Juraj Tekel",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "From Casimir energies to thermal screening on a non-orientable quotient of Schwarzschild--AdS\\textsubscript{5}",
+   "text": "We investigate the one-loop effect of a topological identification on quantum fields in a black hole spacetime.",
+   "arxiv_id": "2612.34919",
+   "authors": "Natthason Autthisin et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "One dual screening, two Virasoro families: DOZZ pole pinching and the quantum Liouville four-point residue",
+   "text": "We derive the two-family structure of the one-screening Liouville four-point function underlying the celestial construction of Stieberger, Taylor and Zhu (STZ) from the exact quantum Liouville theory.",
+   "arxiv_id": "2612.34211",
+   "authors": "Marcin R. Piatek",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Krylov complexity in three-field inflation",
+   "text": "We investigate the quantum dynamics of primordial perturbations in three-field inflation through Krylov complexity.",
+   "arxiv_id": "2612.34115",
+   "authors": "Tao Li et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Holographic warm inflation: an explicit model and its confrontation with the CMB",
+   "text": "Warm inflation requires a sustained transfer of energy from the inflaton to a thermal bath without spoiling the flatness of the inflaton potential, a requirement that has made explicit microscopic realizations difficult.",
+   "arxiv_id": "2612.33964",
+   "authors": "Rudnei O. Ramos",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "Infrared fixed points of defect flows from fusion relations",
+   "text": "This is the second in a series of papers where we study the asymptotic behaviour of chiral deformations of topological line defects in two-dimensional conformal field theory.",
+   "arxiv_id": "2612.32298",
+   "authors": "Federico Ambrosino et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Schwinger--Keldysh Worldline EFT with Macroscopic State Variables",
+   "text": "We develop a Schwinger--Keldysh worldline effective field theory (EFT) that describes the motion of a compact object together with the evolution of its macroscopic internal state.",
+   "arxiv_id": "2612.31961",
+   "authors": "Masataka Ishikawa et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "The sound of Rényi growth",
+   "text": "After a global quench, the entanglement entropy of a holographic plasma grows linearly in time, at a rate set by the entanglement velocity $v_{\\text{E}}$.",
+   "arxiv_id": "2612.31489",
+   "authors": "Julio Virrueta",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "Residues on Permanent Pinches: Examples and Applications",
+   "text": "We present a few regulator and scheme-independent calculations of leading (and some subleading) infrared divergences of Feynman integrals following a prescription we introduced in a previous paper arXiv:2609.02300, which involves integrating residues along desingularizations of permanent pinch kinematics.",
+   "arxiv_id": "2612.32690",
+   "authors": "Cristian Vergu and Shun-Qing Zhang",
+   "section": "Also in hep-th"
+  },
+  {
+   "headline": "Flipped modular flow and AdS$_3$ swing surfaces",
+   "text": "The swing surface prescription \\cite{Apolo:2020bld} reproduces the entanglement entropy of 2d Carrollian CFTs in highest-weight representations in three dimensional flat holography.",
+   "arxiv_id": "2612.33142",
+   "authors": "Joan Simón and Boyang Yu",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "Gauge-invariant off-shell actions for massive $4D,\\mathcal N=2$ BPS higher-spin supermultiplets",
+   "text": "We construct gauge-invariant off-shell harmonic superspace actions for massive \\(4D,\\mathcal N=2\\) BPS higher-spin supermultiplets of arbitrary integer spin \\(s\\geq 2\\) by Kaluza--Klein reduction of massless \\(5D,\\mathcal N=1\\) theories.",
+   "arxiv_id": "2612.35496",
+   "authors": "Nikita Zaigraev",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "The Resonant Schwinger effect: evading the Schwinger suppression with an oscillating electric field",
+   "text": "In the Schwinger effect, the time it takes for a constant electric field to produce electron-positron pairs is exponentially large for a sub-critical electric field, $|E_3|<E_c=m^2/e=1.32\\times10^{18}{\\rm V}{\\rm m}^{-1}$.",
+   "arxiv_id": "2612.35242",
+   "authors": "Kaloian D. Lozanov",
+   "section": "Also in hep-th"
+  },
+  {
+   "headline": "Non-Hermitian gravitons in inflation",
+   "text": "Motivated by quantum gravity, we investigate the effects of non-Hermitian graviton evolution during inflation on primordial gravitational waves.",
+   "arxiv_id": "2612.34909",
+   "authors": "Sugumi Kanno et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Integrated correlators of twisted Wilson lines: an analytic approach to strong coupling",
+   "text": "We study integrated correlators in the four-dimensional $\\mathcal{N}=2$ superconformal quiver gauge theory arising as $\\mathbb{Z}_M$ orbifold of $\\mathcal{N}=4$ super Yang-Mills theory.",
+   "arxiv_id": "2612.34532",
+   "authors": "Lorenzo De Lillo and Alessandro Pini",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "On-shell Approach to Absorptive and Superradiant Scattering of Kerr Black Holes",
+   "text": "We develop an on-shell framework for the absorption and emission of massless bosons by Kerr black holes, including classical superradiance.",
+   "arxiv_id": "2612.34497",
+   "authors": "Katsuki Aoki et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Toward quantum simulation of holographic ground states: costs and limits of sample-based Krylov quantum diagonalization for the Maldacena-Qi model",
+   "text": "Sample-based Krylov quantum diagonalization (SKQD) is a hybrid method: a quantum computer samples bitstrings from time-evolved copies of a simple state, and a classical computer diagonalizes the Hamiltonian exactly in their span.",
+   "arxiv_id": "2612.34347",
+   "authors": "Ashutosh Tripathi et al.",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Vector-Vector Perturbations of Higher-Dimensional Kerr-AdS Black Holes",
+   "text": "When the rotation parameters of a higher-dimensional Kerr-AdS black hole form two or more groups of equal values, the metric contains a complex projective space $\\mathbb{C}P^{m_i}$ for each group.",
+   "arxiv_id": "2612.34322",
+   "authors": "Tsuyoshi Houri et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Fixed-weight continuation of a celestial Liouville conformal family",
+   "text": "Stieberger, Taylor and Zhu (STZ) represented the scalar factor of the celestial four-gluon MHV amplitude in a spherical dilaton-shockwave background by a Liouville one-screening integral.",
+   "arxiv_id": "2612.34264",
+   "authors": "Marcin R. Piatek",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Holographic electrodynamics: surface plasmon polaritons",
+   "text": "We present a systematic and unified formulation of electrodynamics in holographic models of strongly correlated systems by promoting the boundary gauge field to a dynamical degree of freedom and imposing Maxwell's equations through mixed boundary conditions.",
+   "arxiv_id": "2612.33373",
+   "authors": "Ulf Gran and Eric Nilsson",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "A journey through the Bell--CHSH inequality in Quantum Field Theory",
+   "text": "We review our research trajectory on the Bell--Clauser--Horne--Shimony--Holt (Bell--CHSH) inequality in relativistic quantum field theory, from 2022 to the present.",
+   "arxiv_id": "2612.32097",
+   "authors": "M. S. Guimaraes et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Global massive-scalar spectroscopy of Einstein--Skyrme black holes: quasinormal modes, quasi-resonances, and quasibound states",
+   "text": "We investigate the massive-scalar spectrum of the static Einstein--Skyrme black hole using a global connection formulation based on the confluent-Heun radial equation and a Jaffé recurrence. (primary category gr-qc)",
+   "arxiv_id": "2612.31673",
+   "authors": "Danilo S. Ferreira and Luis B. Castro",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Towards $p$-adic Supersymmetric Gauge Theories",
+   "text": "We propose a $p$-adic analogue of the two-sphere partition function, in which the Coulomb branch is the unitary dual of $\\mathbb{Q}_p^\\times$.",
+   "arxiv_id": "2612.35492",
+   "authors": "Ilmar Gahramanov and Firdevs Karakus",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Cubic couplings of Kaluza--Klein scalars on AdS$_5\\times S^5$ from Exceptional Field Theory",
+   "text": "Exceptional Field Theory gives a compact formula for the cubic couplings of Kaluza--Klein scalars around the vacua of a maximal consistent truncation.",
+   "arxiv_id": "2612.35362",
+   "authors": "Bastien Duboeuf",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Rigidity and the M-theory Effective Action through Eight Derivatives",
+   "text": "Supergravity describes the leading interactions of M-theory in eleven dimensions.",
+   "arxiv_id": "2612.34124",
+   "authors": "Savdeep Sethi",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Efficient simulation of interacting quantum field theories with continuous tensor networks",
+   "text": "We develop a variational Monte Carlo framework for simulating interacting quantum field theories with continuous tensor network states (cTNS).",
+   "arxiv_id": "2612.34041",
+   "authors": "Yijian Zou",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Mirror Geometry and Limit Shapes: Periods, Crystals and Quivers",
+   "text": "We study the limit shapes of melting crystals associated with toric Calabi--Yau threefolds whose mirror curves have genus one.",
+   "arxiv_id": "2612.33633",
+   "authors": "Ali Zahabi",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "SDPX.rs: A High-Precision Conic Solver in Rust for the Numerical Bootstrap",
+   "text": "We present SDPX.rs, an open-source conic optimization solver in Rust for the numerical bootstrap.",
+   "arxiv_id": "2612.33256",
+   "authors": "Yongjun Xu",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "CDT String Field Theory as a Fokker Planck-Hamiltonian",
+   "text": "Associated with Generalized Causal Dynamical Triangulations (GCDT) is a string field theory that describes the propagation of one-dimensional spatial universes in proper time.",
+   "arxiv_id": "2612.33220",
+   "authors": "Jan Ambjø rn et al.",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Evolving dark dimension and the refined trans-Planckian censorship conjecture",
+   "text": "String theory is widely believed to be incompatible with a stable de Sitter vacuum, and the de Sitter conj String theory is widely believed to be incompatible with a stable de Sitter vacuum, and the de Sitter conjecture and trans-Planckian Censorship Conjecture (TCC) attempt to quantify this subtlety.",
+   "arxiv_id": "2612.33014",
+   "authors": "Armin Ghazi and Ahmad Moradpouri",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Self-dual Chern-Simons vortices on localized curved surfaces",
+   "text": "We study self-dual vortices of the $(2+1)$-dimensional Abelian Chern-Simons-Higgs model on an asymptotically flat surface of revolution with a localized ring-shaped deformation, with embedding $z(r)=α(r-b)^2/[(r-b)^4+1]$.",
+   "arxiv_id": "2612.32715",
+   "authors": "S. B. B. Almeida et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Holonomy crossings and symplectic area in classical SU(3) Yang-Mills dynamics",
+   "text": "When eigenvalues of flat holonomies approach one another, two transverse colour modes of classical $SU(3)$ Yang--Mills dynamics can interact directly while their backreaction accelerates the diagonal field.",
+   "arxiv_id": "2612.31675",
+   "authors": "Danail Brezov",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Quantization of gravitational modes at null infinity---Part I: A regular representation with non-superselected memory",
+   "text": "We address the quantum gravitational memory problem, understood as the question of whether it is possible to construct a quantum theory of radiative gravitational modes at null infinity, on a separable Hilbert space, in which memory is not superselected.",
+   "arxiv_id": "2612.31500",
+   "authors": "Rodrigo Andrade e Silva",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Consistent Scaling Exponents from Evanescent Operators: Revisiting the Gross-Neveu Model at Four Loops",
+   "text": "Dimensional continuation is an established framework to study non-trivial fixed points and their critical exponents across dimensions.",
+   "arxiv_id": "2612.31498",
+   "authors": "York Schröder et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Vanishing of the Kerr-Newman Love numbers at All Orders and the Role of Symmetries",
+   "text": "We study the static tidal response of Kerr-Newman black holes immersed in external axisymmetric tides. (primary category gr-qc)",
+   "arxiv_id": "2612.33230",
+   "authors": "Alex Kehagias and Antonio Riotto",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Scalar clouds on Landau levels: charged rotating Gödel black holes in five-dimensional supergravity",
+   "text": "Rotating black holes in a Gödel universe suffer a superradiant instability, because the rotation of the universe confines scalar waves as a reflecting box does. (primary category gr-qc)",
+   "arxiv_id": "2612.32016",
+   "authors": "İzzet Sakallı and Canisius Bernard",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Manifest horizon-infinity duality in the extremal Reissner-Nordström spacetime",
+   "text": "A remarkable duality known as Couch-Torrence symmetry exists between extremal black hole horizons and null infinity that links horizon dynamics to the asymptotic structure of gravitational fields. (primary category gr-qc)",
+   "arxiv_id": "2612.31487",
+   "authors": "Sagnik Saha et al.",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Exact Sum Rules on the Coulomb Branch of $\\mathcal{N}=4$ Super Yang-Mills",
+   "text": "We present exact expressions for integrated two-point functions on the Coulomb branch of $\\mathcal N=4$ supersymmetric Yang-Mills theory at finite coupling.",
+   "arxiv_id": "2612.35403",
+   "authors": "Bruno Fernandes et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "An Invitation to Dark Bubble Cosmology: Dark Energy, Braneworlds, and the Swampland",
+   "text": "The Dark Bubble model proposes that a four-dimensional cosmology with a positive cosmological constant can emerge on an expanding brane mediating a transition between two metastable anti-de Sitter vacua.",
+   "arxiv_id": "2612.31519",
+   "authors": "Ivano Basile et al.",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Torsional Carroll Supergravity",
+   "text": "We construct the minimal $\\mathcal{N}=1$ and the extended $\\mathcal{N}=2$ supersymmetric extensions of three-dimensional Carrollian Mielke-Baekler gravity in the Chern-Simons formulation.",
+   "arxiv_id": "2612.35434",
+   "authors": "Francisco Barriga et al.",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "RR-Photons: a point!",
+   "text": "This article investigates the kinetic mixing between (Ramond-Ramond) closed string and open string $U(1)$s by performing string amplitude computations.",
+   "arxiv_id": "2612.35093",
+   "authors": "Jonathan Steiner",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "OTOC of Scalar Field Theory and Superfluid",
+   "text": "The discretization of the massive scalar field theory with both phi4 and phi3 potentials on a lattice yields a system of coupled anharmonic oscillators with quadratic, cubic, and quartic interaction potentials We show that it also describes helium atoms linked by van der Waals forces, which vibrate about the stationary point with different potential coefficients.",
+   "arxiv_id": "2612.34381",
+   "authors": "Wung-Hong Huang",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Constitutive branches and optical degeneracy in magnetically charged black-hole configurations from nonlinear electrodynamics with Lorentz-violating vacua",
+   "text": "We study magnetically charged, static, and spherically symmetric configurations of general relativity coupled to gauge-invariant nonlinear electrodynamics in the Plebański first-order formulation.",
+   "arxiv_id": "2612.34156",
+   "authors": "C. A. Escobar et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Three-Loop Tripole Correlations in the Soft Anomalous Dimension of Massive Partons",
+   "text": "We determine the complete three-loop tripole contribution to the soft anomalous dimension for three massive partons in QCD and $\\mathcal{N}=4$ super Yang-Mills theory.",
+   "arxiv_id": "2612.34121",
+   "authors": "Cong-Hao Qin et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Scalar perturbations of rotating topological stars",
+   "text": "We study neutral massless scalar waves on rotating topological stars (RTS) and rotating black strings (RBS) at vanishing asymptotic Kaluza-Klein (KK) momentum.",
+   "arxiv_id": "2612.33430",
+   "authors": "Zoujian Cao et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Potential Energy in $T\\bar{T}$-Deformed Holographic QCD-like Theories",
+   "text": "We systematically investigate the effect of $T\\bar{T}$ deformation on the potential energy of a static quark-antiquark pair in a non-conformal holographic QCD-like theory.",
+   "arxiv_id": "2612.32177",
+   "authors": "Monireh Ahmadpour and Hajar Ebrahim",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "Massive photon propagator for Generalised Electromagnetism in cosmological spaces",
+   "text": "We study a generalised theory of electromagnetism (GEM) in an expanding universe.",
+   "arxiv_id": "2612.31501",
+   "authors": "Abedennour Dib et al.",
+   "section": "Gravity & Cosmology"
+  },
+  {
+   "headline": "Worldsheet instantons in type IIB theory on $\\mathrm{AdS}_5\\times S^5/\\mathbb{Z}_L$ and twisted correlators in $\\mathcal{N}=2$ circular quiver gauge theories",
+   "text": "We investigate the string theory origin of the leading non-perturbative, strong coupling corrections to planar two-point functions of twisted half-BPS operators in four-dimensional $\\mathcal{N}=2$ circular quiver gauge theories with gauge group $\\mathrm{SU}(N)^L$ at equal couplings.",
+   "arxiv_id": "2612.31486",
+   "authors": "Carlos Barredo Martínez",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "A Quantum Gravity in the Schrödinger Picture",
+   "text": "Celebrating a century of Erwin Schrödinger's breakthrough (1926--2026), we formulate the quantisation of static, spherically symmetric gravity in the Schrödinger picture and derive the evolution of the metric wave function in areal radius. (primary category gr-qc)",
+   "arxiv_id": "2612.35207",
+   "authors": "Benjamin Koch and Ali Riahinia",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "A revisit on the irregular universe in Nieh-Yan modified teleparallel gravity",
+   "text": "The Nieh-Yan modified teleparallel gravity extends the general relativity equivalent model by introducing a coupling between the Nieh-Yan density and an axion-like field within the framework of teleparallel gravity. (primary category gr-qc)",
+   "arxiv_id": "2612.33223",
+   "authors": "Yuxuan Kang and Mingzhe Li",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Kerr-Schild Gauss law and modified Smarr relation in non-minimal $Y(R)F^2$ gravity",
+   "text": "We investigate the Kerr-Schild single-copy Gauss law in four-dimensional non-minimal $Y(R)F^2$ gravity on the selected $Ψ=0$ branch. (primary category gr-qc)",
+   "arxiv_id": "2612.32556",
+   "authors": "Özcan SERT",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Fusion Rings at Prime Height are Complete Intersections",
+   "text": "This paper investigates the WZW fusion ring when the (shifted) height $k+h^\\vee=p$ is a prime number.",
+   "arxiv_id": "2612.33787",
+   "authors": "Volker Braun",
+   "section": "Also in hep-th"
+  },
+  {
+   "headline": "Three-Loop Tripole Correlations of Supersymmetric Wilson Lines",
+   "text": "We compute the three-loop anomalous dimensions correlating three locally supersymmetric Wilson lines in $\\mathcal{N}=4$ super Yang-Mills theory at arbitrary generalized cusp angles.",
+   "arxiv_id": "2612.34101",
+   "authors": "Cong-Hao Qin et al.",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Decoherence from the Sachdev-Ye-Kitaev model",
+   "text": "In this note, we study the decoherence of a particle probe in a Sachdev-Ye-Kitaev (SYK) environment.",
+   "arxiv_id": "2612.33802",
+   "authors": "Da-Shin Lee and Chen-Pin Yeh",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "Higher-Spin Extensions of Higher-Form Symmetries: A Brane Perspective",
+   "text": "We study higher-spin extensions of higher-form symmetries in the frame-like formulation on constant-curvature and self-dual backgrounds.",
+   "arxiv_id": "2612.32617",
+   "authors": "Tung Tran",
+   "section": "Field Theory & Symmetry"
+  },
+  {
+   "headline": "Covariant quantum mechanics in curved spacetimes: From black hole horizons to minisuperspace cosmology",
+   "text": "We write the dynamics of a relativistic particle in terms of velocity components along a set of translation one-forms \\(ξ^{a}{}_μ\\), so that each term of the Euler--Lagrange equations is separately covariant, and derive the associated Poisson structure; classically this is Hamel's formulation in quasi-velocities. (primary category gr-qc)",
+   "arxiv_id": "2612.34722",
+   "authors": "L Horoto and FG Scholtz",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "Optical Signatures of Black-Bounce Spacetimes in Modified Gravity",
+   "text": "The optical signatures of regular compact objects offer a promising avenue for investigating potential deviations from general relativity and exploring the causal nature of spacetime. (primary category gr-qc)",
+   "arxiv_id": "2612.33554",
+   "authors": "C. F. S. Pereira et al.",
+   "section": "Across the Border"
+  },
+  {
+   "headline": "A 4D Chern--Simons Boundary Term for Courant--Hilbert Deformations",
+   "text": "We formulate Courant--Hilbert (CH) deformations of the 2D principal chiral model within 4D Chern--Simons theory by introducing a boundary term associated with the two zeros of the meromorphic one-form $ω$.",
+   "arxiv_id": "2612.34267",
+   "authors": "Jojiro Totsuka and Kentaroh Yoshida",
+   "section": "Holography & Gauge/Gravity"
+  },
+  {
+   "headline": "Towards a full classification of free quotients of CICY threefolds",
+   "text": "Free quotients of complete-intersection Calabi-Yau (CICY) threefolds are usually constructed using automorphisms of an ambient product of projective spaces.",
+   "arxiv_id": "2612.33127",
+   "authors": "Juntao Wang",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "Quantum monopole Love numbers of near-extremal black holes with massive moduli",
+   "text": "Near-extremal charged black holes acquire quantum corrections to their linear response from the Schwarzian mode of the AdS$_2$ throat.",
+   "arxiv_id": "2612.32850",
+   "authors": "Hoang Van Quyet",
+   "section": "Strings, Amplitudes & Supergravity"
+  },
+  {
+   "headline": "RG flow of entanglement entropy to thermal entropy in Gauss--Bonnet gravity",
+   "text": "We study how the flow of the holographic entanglement entropy to the thermal entropy is modified in five-dimensional Gauss--Bonnet (GB) gravity, using the Jacobson--Myers functional in black holes with planar, spherical and hyperbolic horizons.",
+   "arxiv_id": "2612.32803",
+   "authors": "Soumya Adhikari et al.",
+   "section": "Holography & Gauge/Gravity"
+  }
+ ],
+ "footer": "Text is excerpted verbatim from the authors’ abstracts as posted on arXiv and has not been peer reviewed. Follow the links for the full papers.",
+ "title": "The arXiv Gazette",
+ "tagline": "All the preprints fit to print",
+ "date": "Tuesday, December 22, 2026",
+ "edition": "No. 33 · Morning Edition",
+ "categories": [
+  "hep-th",
+  "gr-qc (cross-lists)"
+ ],
+ "stats": {
+  "Papers scanned": "77",
+  "hep-th primary": "65",
+  "gr-qc cross-lists": "12",
+  "Papers covered": "77"
+ }
+}
